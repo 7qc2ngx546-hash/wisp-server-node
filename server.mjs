@@ -1,5 +1,5 @@
 import http from "node:http";
-import wisp from "./dist/esm/index.js";
+import { server as wisp } from "@mercuryworkshop/wisp-js/server";
 
 const port = process.env.PORT || 5001;
 const server = http.createServer((req, res) => {
