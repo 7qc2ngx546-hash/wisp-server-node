@@ -1,5 +1,5 @@
 import http from "node:http";
-import wisp from "./dist/index.js";
+import wisp from "./dist/esm/index.js";
 
 const port = process.env.PORT || 5001;
 const server = http.createServer((req, res) => {
